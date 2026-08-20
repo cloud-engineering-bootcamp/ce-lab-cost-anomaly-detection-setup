@@ -1,57 +1,19 @@
 # Lab M7.06 - Cost Anomaly Detection Setup
-
-**Repository:** [https://github.com/cloud-engineering-bootcamp/ce-lab-cost-anomaly-detection-setup](https://github.com/cloud-engineering-bootcamp/ce-lab-cost-anomaly-detection-setup)
-
-**Activity Type:** Individual  
-**Estimated Time:** 45-60 minutes
-
-## Learning Objectives
-
-Based on Module 7 Day 3 lessons
-
-## Prerequisites
-
-- [ ] AWS account with appropriate permissions
-- [ ] Completed Module 7 lessons through Day 3
-
-## Introduction
-
-This lab applies concepts from the lessons to real AWS resources.
-
-## Your Task
-
-Complete hands-on exercises following lab instructions.
-
-**Time limit:** 45-60 minutes
-
-## Step-by-Step Instructions
-
-### Core Steps
-
-Follow detailed instructions in the lab guide (to be provided by instructor).
-
-Key activities include:
-- Analyzing current state
-- Implementing optimizations
-- Measuring results
-- Documenting findings
-
-## Submission
-
-Submit GitHub repository with:
-1. Lab report documenting your work
-2. Screenshots of results
-3. README with summary
-
-## Verification Checklist
-
-- [ ] Completed all required steps
-- [ ] Documented findings
-- [ ] Captured screenshots
-- [ ] Submitted to GitHub
-
-## Additional Resources
-
-Refer to Module 7 Day 3 lessons and AWS documentation.
-
-**Good luck! 🚀**
+ 
+## What I Did
+- Created SNS topic and email subscription for anomaly alerts
+- Configured two Cost Anomaly Detection monitors (all-services + EC2-scoped)
+- Set up subscriptions with immediate and daily digest frequencies
+- Built response runbook for cost anomaly incidents
+ 
+## Key Findings
+- Anomaly detection takes 24+ hours to build an initial spending model
+- IMMEDIATE frequency is best for high-impact services like EC2
+- Threshold expressions prevent alert fatigue from minor fluctuations
+- Combining DIMENSIONAL and CUSTOM monitors gives broad + targeted coverage
+ 
+## Screenshots
+- SNS topic and confirmed subscription
+- Cost Anomaly Detection monitors in console
+- Anomaly subscriptions configuration
+- Anomaly history dashboard
